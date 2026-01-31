@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #FE7F2D;
+  --color-secondary: #215E61;
+  --color-dark: #233D4D;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF8F3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #FE7F2D, #215E61);
+  border-radius: 5px;
+}
+
+.script-font {
+  font-family: 'Dancing Script', cursive;
+}
+
+.serif-font {
+  font-family: 'Playfair Display', serif;
+}
+
+.elegant-font {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.mono-font {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-30px) rotate(5deg); }
+}
+
+@keyframes float-reverse {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(30px) rotate(-5deg); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 30px rgba(254, 127, 45, 0.3), 0 0 60px rgba(33, 94, 97, 0.2); }
+  50% { box-shadow: 0 0 50px rgba(254, 127, 45, 0.5), 0 0 100px rgba(33, 94, 97, 0.3); }
+}
+
+@keyframes text-shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes border-dance {
+  0%, 100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+  50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+}
+
+.animate-float { animation: float 8s ease-in-out infinite; }
+.animate-float-reverse { animation: float-reverse 8s ease-in-out infinite; }
+.animate-pulse-glow { animation: pulse-glow 4s ease-in-out infinite; }
+.animate-border-dance { animation: border-dance 8s ease-in-out infinite; }
+
+.gradient-text {
+  background: linear-gradient(135deg, #FE7F2D 0%, #215E61 25%, #FE7F2D 50%, #215E61 75%, #FE7F2D 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: text-shimmer 4s linear infinite;
+}
+
+::selection {
+  background-color: #FE7F2D;
+  color: white;
+}

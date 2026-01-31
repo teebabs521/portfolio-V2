@@ -1,0 +1,16 @@
+# Robots.txt for tundedev.me
+# Fullstack Developer Portfolio - Tunde Dev
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://tundedev.me/sitemap.xml
+
+# Crawl-delay (optional, for politeness)
+Crawl-delay: 1
+
+# Block common bot traps
+Disallow: /api/
+Disallow: /*.json$
+Disallow: /node_modules/
