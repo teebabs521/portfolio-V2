@@ -557,7 +557,7 @@ export default function App() {
                       <div className="w-48 h-48 mx-auto rounded-full bg-gradient-to-br from-[#FE7F2D] to-[#215E61] flex items-center justify-center mb-8 animate-pulse-glow shadow-2xl animate-border-dance">
                         <span className="text-7xl font-bold text-white serif-font">TD</span>
                       </div>
-                      <p className={`text-xl font-semibold ${dark ? 'text-white' : 'text-[#233D4D]'}`}>Tunde Dev</p>
+                      <p className={`text-xl font-semibold ${dark ? 'text-white' : 'text-[#233D4D]'}`}>Dev Tunde</p>
                       <p className={`text-sm mono-font ${dark ? 'text-white/50' : 'text-[#233D4D]/50'}`}>Fullstack Developer</p>
                     </div>
                   </div>
@@ -610,7 +610,7 @@ export default function App() {
             <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#FE7F2D] to-[#215E61] flex items-center justify-center">
               <Terminal size={20} className="text-white" />
             </div>
-            <span className={`text-sm ${dark ? 'text-white/50' : 'text-[#233D4D]/50'}`}>© 2026 Tunde Dev. </span>
+            <span className={`text-sm ${dark ? 'text-white/50' : 'text-[#233D4D]/50'}`}>© 2026 Dev Tunde. </span>
           </div>
           <p className={`text-sm flex items-center gap-2 mono-font ${dark ? 'text-white/50' : 'text-[#233D4D]/50'}`}><Code2 size={16} />Built with React & Tailwind</p>
         </div>
