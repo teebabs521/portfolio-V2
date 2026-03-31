@@ -44,9 +44,9 @@ export const projects = [
   { 
     title: 'Rakia', 
     category: 'Web Project', 
-    description: 'A modern JavaScript-based web application showcasing interactive features and responsive design principles.', 
+    description: 'A modern fashion/tailoring web application showcasing unique tailoring elements, interactive features and responsive design principles.', 
     gradient: 'linear-gradient(135deg, #233D4D 0%, #FE7F2D 100%)', 
-    tags: ['JavaScript', 'HTML5', 'CSS3', 'Responsive'],
+    tags: ['JavaScript', 'HTML5', 'CSS3', 'PHP'],
     github: 'https://github.com/teebabs521/Rakia'
   },
 ];

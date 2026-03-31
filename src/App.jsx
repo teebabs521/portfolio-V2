@@ -578,11 +578,11 @@ export default function App() {
           <TextReveal delay={200}><p className={`text-lg md:text-xl mb-14 max-w-2xl mx-auto ${dark ? 'text-white/60' : 'text-[#233D4D]/60'}`}>Have a project in mind? Let's create something <span className="script-font text-2xl text-[#FE7F2D]">exceptional</span> together.</p></TextReveal>
           
           <TextReveal delay={300}>
-            <MagneticButton href="mailto:hello@tundedev.me" className={`inline-flex items-center gap-5 text-2xl md:text-4xl font-bold group ${dark ? 'text-white hover:text-[#FE7F2D]' : 'text-[#233D4D] hover:text-[#FE7F2D]'}`}>
+            <MagneticButton href="mailto:hello@devtunde.com" className={`inline-flex items-center gap-5 text-2xl md:text-4xl font-bold group ${dark ? 'text-white hover:text-[#FE7F2D]' : 'text-[#233D4D] hover:text-[#FE7F2D]'}`}>
               <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#FE7F2D] to-[#215E61] flex items-center justify-center group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-lg">
                 <Mail size={32} className="text-white" />
               </div>
-              hello@tundedev.me
+              hello@devtunde.com
               <ArrowUpRight size={36} className="group-hover:translate-x-2 group-hover:-translate-y-2 transition-transform" />
             </MagneticButton>
           </TextReveal>
